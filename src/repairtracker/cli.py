@@ -19,6 +19,8 @@ from .promotion import (
 from .storage import SQLiteEventStore
 
 
+import utils.transport
+import utils.session
 def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="repairtracker")
     sub = parser.add_subparsers(dest="command", required=True)
